@@ -1,0 +1,32 @@
+import {
+  GraduationCap,
+  Landmark,
+  FolderCheck,
+  ShieldCheck,
+  Fingerprint,
+  CreditCard,
+  BadgeCheck,
+  IdCard,
+  Car,
+  FileText,
+  User,
+  PackageCheck,
+  Globe2,
+  type LucideIcon,
+} from "lucide-react";
+
+export const iconMap: Record<string, LucideIcon> = {
+  GraduationCap,
+  Landmark,
+  FolderCheck,
+  ShieldCheck,
+  Fingerprint,
+  CreditCard,
+  BadgeCheck,
+  IdCard,
+  Car,
+  FileText,
+  User,
+  PackageCheck,
+  Globe2,
+};
